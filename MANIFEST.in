@@ -1,0 +1,4 @@
+include examples/compare.py
+include examples/handbook/*.md
+include examples/handbook/*.txt
+include tests/test_*.py
